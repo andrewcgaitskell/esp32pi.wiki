@@ -6,29 +6,37 @@ apt-get update
 
 apt-get upgrade
 
-apt-get install git; wget
+apt-get install
+git 
+wget 
+make 
+libncurses-dev 
+flex 
+bison 
+gperf 
+python 
+python-serial 
+gawk 
+grep 
+gettext 
+automake 
+texinfo 
+help2man 
+libtool 
+libtool-bin 
+python-dev 
+python-pip 
+python-pip3 
+build-essential 
+libssl-dev 
+libffi-dev 
+python3-dev 
+build-essential 
+libssl-dev 
+libffi-dev 
+python-dev 
+apache2 -y 
 
-
-sudo apt-get install wget
-sudo apt-get install make
-sudo apt-get install libncurses-dev
-sudo apt-get install flex
-sudo apt-get install bison
-sudo apt-get install gperf
-sudo apt-get install python
-sudo apt-get install python-serial
-
-sudo apt-get install gawk
-
-sudo apt-get install grep
-sudo apt-get install gettext
-sudo apt-get install automake
-sudo apt-get install texinfo
-sudo apt-get install help2man
-sudo apt-get install libtool
-sudo apt-get install libtool-bin
-sudo apt-get install python-dev
-sudo apt-get install python-pip
 
 check pwd is home/pi
 do not do any of the following as sudo
