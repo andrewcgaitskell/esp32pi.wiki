@@ -1,9 +1,14 @@
 mostly from https://esp32.com/viewtopic.php?t=256
 
+sudo su
 
-sudo apt-get update
+apt-get update
 
-sudo apt-get install git
+apt-get upgrade
+
+apt-get install git; wget
+
+
 sudo apt-get install wget
 sudo apt-get install make
 sudo apt-get install libncurses-dev
