@@ -25,7 +25,7 @@ help2man
 libtool 
 libtool-bin 
 python-dev 
-python-pip  
+python-pip 
 build-essential 
 libssl-dev 
 libffi-dev 
